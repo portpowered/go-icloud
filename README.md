@@ -66,3 +66,5 @@ Synthetic paired replay establishes
 compatibility with the pinned Python reference; it does not establish successful
 live operation for every account. See the contributor [completion matrix](docs/completion-matrix.md)
 for remaining implementation and release acceptance work.
+
+To use iCloud Find My, files and reminders from ChatGPT, Claude or another AI assistant without writing code, see [iCloud MCP](https://github.com/portpowered/port-os-smart-home-cloud-mcp/blob/main/providers/icloud-mcp.md) in Port OS Smart Home Cloud MCP.
