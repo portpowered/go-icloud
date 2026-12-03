@@ -25,6 +25,7 @@ func deviceRequest() icloud.GetAccountDevicesRequest {
 		PhotosServiceURL:          "",
 		PhotosUploadServiceURL:    "",
 		LegacyRemindersServiceURL: "", RemindersServiceURL: "",
+		CalendarServiceURL: "", NotesServiceURL: "",
 		DriveToken:       "",
 		FindMyServiceURL: "", SetupServiceURL: "", SessionToken: nil,
 		Cookies:                 nil,
