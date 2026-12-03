@@ -585,6 +585,9 @@ type AuthContext struct {
 	// AccountServiceURL HTTPS account origin from authenticated discovery; required by account reads except regional plan summaries.
 	AccountServiceURL string `json:"accountServiceURL,omitempty"`
 
+	// CalendarServiceURL Account-discovered Calendar service origin.
+	CalendarServiceURL string `json:"calendarServiceURL,omitempty"`
+
 	// ChinaMainland Authenticated account region; true selects the mainland China subscription gateway.
 	ChinaMainland *bool `json:"chinaMainland,omitempty"`
 
@@ -617,6 +620,9 @@ type AuthContext struct {
 
 	// LegacyRemindersServiceURL Account-discovered legacy Reminders origin for GetLegacyRemindersSnapshot.
 	LegacyRemindersServiceURL string `json:"legacyRemindersServiceURL,omitempty"`
+
+	// NotesServiceURL Account-discovered private CloudKit origin for Notes.
+	NotesServiceURL string `json:"notesServiceURL,omitempty"`
 
 	// PhotosServiceURL HTTPS CloudKit origin from authenticated discovery; required by Photos operations.
 	PhotosServiceURL string `json:"photosServiceURL,omitempty"`

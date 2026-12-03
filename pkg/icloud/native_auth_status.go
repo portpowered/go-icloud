@@ -65,6 +65,8 @@ func clearNativeDerivedState(state NativeAuthState) NativeAuthState {
 	state.Auth.SharedPhotosServiceURL = ""
 	state.Auth.RemindersServiceURL = ""
 	state.Auth.LegacyRemindersServiceURL = ""
+	state.Auth.CalendarServiceURL = ""
+	state.Auth.NotesServiceURL = ""
 
 	return state
 }

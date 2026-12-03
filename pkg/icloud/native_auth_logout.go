@@ -90,6 +90,8 @@ func clearedNativeAuthState(state NativeAuthState) NativeAuthState {
 	boundary.FindMyServiceURL = ""
 	boundary.RemindersServiceURL = ""
 	boundary.LegacyRemindersServiceURL = ""
+	boundary.CalendarServiceURL = ""
+	boundary.NotesServiceURL = ""
 	boundary.AccountServiceURL = ""
 	boundary.DriveDocumentServiceURL = ""
 	boundary.Headers = nil
