@@ -1,0 +1,67 @@
+openapi: 3.0.3
+info:
+  title: iCloud Calendar read responses
+  version: "1"
+paths: {}
+components:
+  schemas:
+    CalendarCollections:
+      type: object
+      required: [Collection]
+      properties:
+        Collection:
+          type: array
+          items:
+            $ref: '#/components/schemas/CalendarCollection'
+    CalendarCollection:
+      type: object
+      required: [guid, title]
+      properties:
+        guid:
+          type: string
+          x-go-name: ID
+        title:
+          type: string
+    CalendarEvents:
+      type: object
+      required: [Event]
+      properties:
+        Event:
+          type: array
+          items:
+            $ref: '#/components/schemas/CalendarEvent'
+    CalendarEvent:
+      type: object
+      required: [guid, pGuid, title, allDay, startDate, endDate]
+      properties:
+        guid:
+          type: string
+          x-go-name: ID
+        pGuid:
+          type: string
+          x-go-name: CalendarID
+        title:
+          type: string
+        allDay:
+          type: boolean
+        startDate:
+          type: array
+          items:
+            x-go-type: stdjson.RawMessage
+            x-go-type-import:
+              path: encoding/json
+              name: stdjson
+        endDate:
+          type: array
+          items:
+            x-go-type: stdjson.RawMessage
+            x-go-type-import:
+              path: encoding/json
+              name: stdjson
+        location:
+          type: string
+        description:
+          type: string
+        tz:
+          type: string
+          x-go-name: TimeZone

@@ -53,6 +53,7 @@ func sdkAccountAuth(initial accountInitial) icloud.AuthContext {
 		SharedPhotosServiceURL:    "",
 		PhotosServiceURL:          "",
 		LegacyRemindersServiceURL: "", RemindersServiceURL: "",
+		CalendarServiceURL: "", NotesServiceURL: "",
 		DriveToken:       "",
 		FindMyServiceURL: "", SetupServiceURL: "", SessionToken: nil,
 		Cookies:                 sdkAccountCookies(initial.Cookies),

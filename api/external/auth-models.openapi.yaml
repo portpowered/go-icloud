@@ -109,6 +109,9 @@
             "$ref": "#/components/schemas/AuthService",
             "x-order": 6
           },
+          "calendar": {
+            "$ref": "#/components/schemas/AuthService"
+          },
           "sharedstreams": {
             "$ref": "#/components/schemas/AuthService"
           },

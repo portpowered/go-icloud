@@ -1014,6 +1014,7 @@ type AuthWebServices struct {
 	Photos               *AuthService           `json:"photos,omitempty"`
 	Ckdatabasews         *AuthService           `json:"ckdatabasews,omitempty"`
 	Reminders            *AuthService           `json:"reminders,omitempty"`
+	Calendar             *AuthService           `json:"calendar,omitempty"`
 	Photosupload         *AuthService           `json:"photosupload,omitempty"`
 	Sharedstreams        *AuthService           `json:"sharedstreams,omitempty"`
 	AdditionalProperties map[string]AuthService `json:"-"`
@@ -3388,6 +3389,14 @@ func (a *AuthWebServices) UnmarshalJSON(b []byte) error {
 		delete(object, "reminders")
 	}
 
+	if raw, found := object["calendar"]; found {
+		err = json.Unmarshal(raw, &a.Calendar)
+		if err != nil {
+			return fmt.Errorf("error reading 'calendar': %w", err)
+		}
+		delete(object, "calendar")
+	}
+
 	if raw, found := object["photosupload"]; found {
 		err = json.Unmarshal(raw, &a.Photosupload)
 		if err != nil {
@@ -3469,6 +3478,13 @@ func (a AuthWebServices) MarshalJSON() ([]byte, error) {
 		object["reminders"], err = json.Marshal(a.Reminders)
 		if err != nil {
 			return nil, fmt.Errorf("error marshaling 'reminders': %w", err)
+		}
+	}
+
+	if a.Calendar != nil {
+		object["calendar"], err = json.Marshal(a.Calendar)
+		if err != nil {
+			return nil, fmt.Errorf("error marshaling 'calendar': %w", err)
 		}
 	}
 

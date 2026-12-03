@@ -321,6 +321,13 @@
             "description": "Optional build parameter from the authentication context; omission remains omission.",
             "type": "string"
           },
+          "calendarServiceURL": {
+            "description": "Account-discovered Calendar service origin.",
+            "format": "uri",
+            "type": "string",
+            "x-go-name": "CalendarServiceURL",
+            "x-go-type-skip-optional-pointer": true
+          },
           "clientID": {
             "description": "Client identifier reused by this account session.",
             "minLength": 1,
@@ -377,6 +384,13 @@
             "format": "uri",
             "type": "string",
             "x-go-name": "LegacyRemindersServiceURL",
+            "x-go-type-skip-optional-pointer": true
+          },
+          "notesServiceURL": {
+            "description": "Account-discovered private CloudKit origin for Notes.",
+            "format": "uri",
+            "type": "string",
+            "x-go-name": "NotesServiceURL",
             "x-go-type-skip-optional-pointer": true
           },
           "photosServiceURL": {

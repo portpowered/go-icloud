@@ -208,6 +208,8 @@ func projectAuthResult(state AuthContext, trustToken string, response *webtransp
 	state.AccountServiceURL = ""
 
 	state.LegacyRemindersServiceURL = ""
+	state.CalendarServiceURL = ""
+	state.NotesServiceURL = ""
 	state.RemindersServiceURL = ""
 	state.PhotosServiceURL = ""
 	state.PhotosUploadServiceURL = ""
@@ -216,6 +218,8 @@ func projectAuthResult(state AuthContext, trustToken string, response *webtransp
 	if data.Webservices != nil {
 		state.AccountServiceURL = authServiceURL(data.Webservices.Account)
 		state.LegacyRemindersServiceURL = authServiceURL(data.Webservices.Reminders)
+		state.CalendarServiceURL = authServiceURL(data.Webservices.Calendar)
+		state.NotesServiceURL = authServiceURL(data.Webservices.Ckdatabasews)
 		state.RemindersServiceURL = authServiceURL(data.Webservices.Ckdatabasews)
 		state.PhotosServiceURL = authServiceURL(data.Webservices.Ckdatabasews)
 		state.PhotosUploadServiceURL = authServiceURL(data.Webservices.Photosupload)
